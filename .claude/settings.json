@@ -4,7 +4,7 @@
       "command": "node",
       "args": ["C:/tools/godot-mcp/build/index.js"],
       "env": {
-        "GODOT_PATH": "C:\\Users\\Fernando\\Downloads\\Godot_v4.7.1-stable_win64.exe\\Godot_v4.7.1-stable_win64.exe"
+        "GODOT_PATH": "C:\\Users\\Fernando\\Downloads\\Godot_v4.7.1-stable_win64.exe"
       }
     },
     "context7": {
