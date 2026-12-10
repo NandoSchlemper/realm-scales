@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "godot-mcp": {
+      "command": "node",
+      "args": ["C:/tools/godot-mcp/build/index.js"],
+      "env": {
+        "GODOT_PATH": "C:\\Users\\Fernando\\Downloads\\Godot_v4.7.1-stable_win64.exe"
+      }
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  }
+}
