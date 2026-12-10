@@ -12,4 +12,4 @@ A turn-based political and combat fantasy RPG driven by **Utility AI**, **probab
 - **Emergent Narrative:** Turn-by-turn world state propagation creates dynamic, unscripted political outcomes.
 
 ### Tech Stack
-- **Engine:** Godot 4 (GDScript)
+- **Engine:** Golang
